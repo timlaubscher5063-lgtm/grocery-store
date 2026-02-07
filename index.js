@@ -27,6 +27,7 @@ const inventory = [
  */
 function logNames(items) {
   // TODO: use `forEach`
+  items.forEach((item) => console.log(item.name));
 }
 
 /**
@@ -35,6 +36,7 @@ function logNames(items) {
  */
 function getUppercaseNames(items) {
   // TODO: use `map`
+  return items.map((item) => item.name.toUpperCase());
 }
 
 /**
@@ -92,7 +94,7 @@ console.log(`In total, we have ${countItems(inventory)} items in stock.`);
 
 const totalCost = getTotalPrice(inventory);
 console.log(
-  `It would cost $${totalCost?.toFixed(2)} to purchase everything in stock.`
+  `It would cost $${totalCost?.toFixed(2)} to purchase everything in stock.`,
 );
 
 const itemId = prompt("Enter the ID of an item:", "1");
@@ -101,7 +103,7 @@ console.log(getItemById(inventory, +itemId));
 
 const itemName = prompt("Enter the name of an item:", "apple");
 console.log(
-  `The price of ${itemName} is ${getItemPriceByName(inventory, itemName)}.`
+  `The price of ${itemName} is ${getItemPriceByName(inventory, itemName)}.`,
 );
 
 const category = prompt("Enter a category you would like to see:", "fruit");
